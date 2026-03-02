@@ -37,14 +37,14 @@ This dashboard provides:
 
 1️⃣ Clone the repository:
 
-git clone https://github.com/your-username/data-analysis-dashboard.git
-cd data-analysis-dashboard
+git clone https://github.com/DeepMohite2607/FUTURE_DS_03.git
+cd FUTURE_DS_03
 
 2️⃣ Install required libraries:
 
 pip install pandas numpy matplotlib seaborn
 ▶️ How to Run
-python analysis.py
+python FUTURE_DS_03.py
 
 This will:
 
